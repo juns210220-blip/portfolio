@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>한서윤 | 웹 개발자 포트폴리오</title>
+  <meta name="description" content="따뜻한 사용자 경험을 만드는 웹 개발자 한서윤의 포트폴리오입니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="#hero" class="logo">seoyun<span>.dev</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="#hero" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" style="background-image: url('images/hero.png');"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="hero-eyebrow">Frontend Web Developer</p>
+        <h1 class="hero-title">
+          코드 한 줄에도<br />
+          <em>온기</em>를 담습니다
+        </h1>
+        <p class="hero-desc">
+          안녕하세요, 사람의 마음에 닿는 웹을 만드는 개발자 <strong>한서윤</strong>입니다.
+        </p>
+        <a href="#about" class="btn">저에 대해 더 알아보기</a>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="아래로 스크롤">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <div class="image-frame">
+            <img src="images/profile.png" alt="노트북과 차를 곁에 둔 개발자 일러스트" />
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <p class="section-label">About me</p>
+          <h2 class="section-title">천천히, 그러나 단단하게<br />만들어 가는 사람</h2>
+          <p>
+            3년 차 프론트엔드 개발자로, 사용자가 화면 앞에서 편안함을 느끼는 순간을 가장 좋아합니다.
+            작은 인터랙션 하나, 읽기 좋은 글자 간격 하나까지 고민하며 만듭니다.
+          </p>
+          <p>
+            HTML·CSS·JavaScript의 기본기를 바탕으로 React와 TypeScript를 주로 다루며,
+            웹 접근성과 성능 최적화에 관심이 많습니다.
+          </p>
+
+          <ul class="about-facts">
+            <li><span class="fact-num" data-count="3">0</span><span class="fact-label">년 차 개발 경력</span></li>
+            <li><span class="fact-num" data-count="24">0</span><span class="fact-label">개의 프로젝트</span></li>
+            <li><span class="fact-num" data-count="1200">0</span><span class="fact-label">잔의 커피</span></li>
+          </ul>
+
+          <ul class="tags">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>TypeScript</li>
+            <li>React</li>
+            <li>Web Accessibility</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-quote">“좋은 코드는 결국, 사람을 위한 것.”</p>
+      <div class="footer-links">
+        <a href="mailto:hello@example.com">Email</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" aria-disabled="true">Blog</a>
+      </div>
+      <p class="copyright">&copy; <span id="year"></span> Han Seoyun. Made with vanilla HTML, CSS &amp; JS.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
